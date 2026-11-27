@@ -1,0 +1,7 @@
+numpy
+opencv-python
+faster-whisper
+torch
+transformers
+sentencepiece
+Pillow
